@@ -1,5 +1,5 @@
 # Gujarati (guj) book names and abbreviations for biblelib
-# DRAFT - needs review by a native Gujarati reader before release.
+# DRAFT - needs review by a native Gujarati reader.
 # Conventions: Protestant canon names and abbreviations follow the Indian Revised Version (Gujarati) 2019
 #   (Bridge Connectivity Solutions; open.bible): name = USFM \h short title, abbrev = USFM \toc3 with the IRV's
 #   periods removed (e.g. ઉત્પ.  ->  ઉત્પ; ગી.શા.  ->  ગીશા), since Gujarati does not require them. Ordinals use Western digits as in the source (e.g. 1 શમુએલ).
