@@ -3,8 +3,10 @@
 # Conventions: Protestant canon names and abbreviations follow the Indian Revised Version (Gujarati) 2019
 #   (Bridge Connectivity Solutions; open.bible): name = USFM \h short title, abbrev = USFM \toc3 as published
 #   (including its trailing periods, e.g. ઉત્પ.). Ordinals use Western digits as in the source (e.g. 1 શમુએલ).
-# Deuterocanonical and extended-canon rows are NOT in the IRV. They are drafted by converting the Hindi (hin)
-#   rows from Devanagari to Gujarati script, so they have lower confidence and need native review.
+# Deuterocanonical and extended-canon rows are NOT in the IRV. They were drafted by converting the Hindi (hin)
+#   rows to Gujarati script, then reworded to Gujarati and respelled to match IRV conventions (e.g. યર્મિયા,
+#   એઝરા, દાનિયેલ, હનોખ, સુલેમાન, મનાશ્શા); abbreviations follow the IRV style (short, trailing period). These rows
+#   have lower confidence than the Protestant canon and need native review.
 # cv_sep: :
 # Protestant canon
 usfmname	name	abbrev
@@ -48,27 +50,27 @@ HAG	હાગ્ગાય	હાગ.
 ZEC	ઝખાર્યા	ઝખ.
 MAL	માલાખી	માલા.
 # Deuterocanonical books
-TOB	તોબિત	તોબિ
-JDT	યૂદિત	યૂદિ
-ESG	એસ્તેર (યૂનાની)	એસ્તયૂ
+TOB	તોબિત	તોબિ.
+JDT	યૂદિત	યૂદિ.
+ESG	એસ્તેર (ગ્રીક)	એસ્ત.ગ્રી.
 WIS	બુદ્ધિ	બુદ્ધિ
-SIR	સીરાખ	સીરા
-BAR	બારૂક	બારૂ
-LJE	યિર્મયાહ કા પત્ર	યિર્મ.પ
-S3Y	તીન યુવકોં કા ગીત	તી.યુગી
-SUS	સુસન્ના	સુસન
-BEL	બેલ ઔર અજગર	બેલ.અજ
-1MA	1 મકાબી	1મકાબી
-2MA	2 મકાબી	2મકાબી
-1ES	1 એજ્રા	1એજ્રા
-MAN	મનશ્શે કી પ્રાર્થના	મનશ્શે.પ્રા
-PS2	ભજન 151	ભજ151
-3MA	3 મકાબી	3મકાબી
-2ES	2 એજ્રા (લૈટિન)	2એજ્રા
-4MA	4 મકાબી	4મકાબી
+SIR	સીરાખ	સીરા.
+BAR	બારૂક	બારૂ.
+LJE	યર્મિયાનો પત્ર	યર્મિ.પ.
+S3Y	ત્રણ જુવાનોનું ગીત	ત્રણ.જુ.
+SUS	સુસાન્ના	સુસા.
+BEL	બેલ અને અજગર	બેલ.અ.
+1MA	1 મક્કાબી	1 મક્કા.
+2MA	2 મક્કાબી	2 મક્કા.
+1ES	1 એઝરા	1 એઝ.
+MAN	મનાશ્શાની પ્રાર્થના	મનાશ્શા.પ્રા.
+PS2	ગીતશાસ્ત્ર 151	ગી.શા.151
+3MA	3 મક્કાબી	3 મક્કા.
+2ES	2 એઝરા (લેટિન)	2 એઝ.
+4MA	4 મક્કાબી	4 મક્કા.
 ODA	ઓડ્સ	ઓડ્સ
-PSS	સુલૈમાન કે ભજન	સુ.ભજ
-LAO	લૌદીકિયા પત્ર	લૌદિ.પ
+PSS	સુલેમાનનાં ગીતશાસ્ત્ર	સુ.ગી.શા.
+LAO	લાઓદિકીઓને પત્ર	લાઓ.
 # New Testament
 MAT	માથ્થી	માથ.
 MRK	માર્ક	માર્ક
@@ -98,17 +100,17 @@ JAS	યાકૂબનો પત્ર	યાકૂ.
 JUD	યહૂદાનો પત્ર	યહૂ.
 REV	પ્રકટીકરણ	પ્રક.
 # Extended canon (Ethiopian, Syriac, etc.)
-ENO	હનોક	હનોક
-2BA	2 બારૂક	2બારૂ
-LBA	બારૂક કા પત્ર	બારૂ.પ
-DAG	દાનિએલ (યૂનાની)	દાન.યૂ
-EZA	એજ્રા કા પ્રકાશન	એજ્રા.પ્ર
-5EZ	5 એજ્રા	5એજ્રા
-6EZ	6 એજ્રા	6એજ્રા
-PS3	ભજન 152-155	ભજ152
-JUB	યૂબિલીજ	યૂબિ
-1MQ	1 મેકાબ્યાન	1મેકા
-2MQ	2 મેકાબ્યાન	2મેકા
-3MQ	3 મેકાબ્યાન	3મેકા
-REP	નિંદા	નિંદા
-4BA	4 બારૂક	4બારૂ
+ENO	હનોખ	હનોખ
+2BA	2 બારૂક	2 બારૂ.
+LBA	બારૂકનો પત્ર	બારૂ.પ.
+DAG	દાનિયેલ (ગ્રીક)	દાનિ.ગ્રી.
+EZA	એઝરાનું પ્રકટીકરણ	એઝ.પ્ર.
+5EZ	5 એઝરા	5 એઝ.
+6EZ	6 એઝરા	6 એઝ.
+PS3	ગીતશાસ્ત્ર 152-155	ગી.શા.152
+JUB	જ્યુબિલીઝ	જ્યુબિ.
+1MQ	1 મેકાબ્યાન	1 મેકા.
+2MQ	2 મેકાબ્યાન	2 મેકા.
+3MQ	3 મેકાબ્યાન	3 મેકા.
+REP	ઠપકો	ઠપકો
+4BA	4 બારૂક	4 બારૂ.
