@@ -293,10 +293,10 @@ class TestLocalizedBooksGuj:
         """Test that the Gujarati localization file loads and spot-check names."""
         assert self.guj.lang == "guj"
         assert self.guj.get_name("GEN") == "ઉત્પત્તિ"
-        assert self.guj.get_abbrev("GEN") == "ઉત્પ."
+        assert self.guj.get_abbrev("GEN") == "ઉત્પ"
         assert self.guj.get_name("MRK") == "માર્ક"
         assert self.guj.get_name("1SA") == "1 શમુએલ"
-        assert self.guj.get_abbrev("1CO") == "1 કરિં."
+        assert self.guj.get_abbrev("1CO") == "1 કરિં"
         assert self.guj.get_name("REV") == "પ્રકટીકરણ"
 
     def test_cv_sep(self) -> None:
