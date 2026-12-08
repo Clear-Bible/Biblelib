@@ -1,0 +1,116 @@
+# Gujarati (guj) book names and abbreviations for biblelib
+# DRAFT - needs review by a native Gujarati reader.
+# Conventions: Protestant canon names and abbreviations follow the Indian Revised Version (Gujarati) 2019
+#   (Bridge Connectivity Solutions; open.bible): name = USFM \h short title, abbrev = USFM \toc3 with the IRV's
+#   periods removed (e.g. ઉત્પ.  ->  ઉત્પ; ગી.શા.  ->  ગીશા), since Gujarati does not require them. Ordinals use Western digits as in the source (e.g. 1 શમુએલ).
+# Deuterocanonical and extended-canon rows are NOT in the IRV. They were drafted by converting the Hindi (hin)
+#   rows to Gujarati script, then reworded to Gujarati and respelled to match IRV conventions (e.g. યર્મિયા,
+#   એઝરા, દાનિયેલ, હનોખ, સુલેમાન, મનાશ્શા); abbreviations follow the IRV style (short, no periods). These rows
+#   have lower confidence than the Protestant canon and need native review.
+# cv_sep: :
+# Protestant canon
+usfmname	name	abbrev
+GEN	ઉત્પત્તિ	ઉત્પ
+EXO	નિર્ગમન	નિર્ગ
+LEV	લેવી	લેવી
+NUM	ગણના	ગણ
+DEU	પુનર્નિયમ	પુન
+JOS	યહોશુઆ	યહો
+JDG	ન્યાયાધીશો	ન્યાય
+RUT	રૂથ	રૂથ
+1SA	1 શમુએલ	1 શમુ
+2SA	2 શમુએલ	2 શમુ
+1KI	1 રાજાઓ	1 રાજા
+2KI	2 રાજાઓ	2 રાજા
+1CH	1 કાળવૃતાંત	1 કાળ
+2CH	2 કાળવૃતાંત	2 કાળ
+EZR	એઝરા	એઝ
+NEH	નહેમ્યા	નહે
+EST	એસ્તેર	એસ્ત
+JOB	અયૂબ	અયૂ
+PSA	ગીતશાસ્ત્ર	ગીશા
+PRO	નીતિવચનો	નીતિ
+ECC	સભાશિક્ષક	સભા
+SNG	ગીતોનું ગીત	ગીત
+ISA	યશાયા	યશા
+JER	યર્મિયા	યર્મિ
+LAM	યર્મિયાનો વિલાપ	વિલા
+EZK	હઝકિયેલ	હઝ
+DAN	દાનિયેલ	દાનિ
+HOS	હોશિયા	હોશ
+JOL	યોએલ	યોએ
+AMO	આમોસ	આમ
+OBA	ઓબાદ્યા	ઓબ
+JON	યૂના	યૂન
+MIC	મીખાહ	મીખ
+NAM	નાહૂમ	નાહૂ
+HAB	હબાક્કુક	હબ
+ZEP	સફાન્યા	સફા
+HAG	હાગ્ગાય	હાગ
+ZEC	ઝખાર્યા	ઝખ
+MAL	માલાખી	માલા
+# Deuterocanonical books
+TOB	તોબિત	તોબિ
+JDT	યૂદિત	યૂદિ
+ESG	એસ્તેર (ગ્રીક)	એસ્તગ્રી
+WIS	બુદ્ધિ	બુદ્ધિ
+SIR	સીરાખ	સીરા
+BAR	બારૂક	બારૂ
+LJE	યર્મિયાનો પત્ર	યર્મિપ
+S3Y	ત્રણ જુવાનોનું ગીત	ત્રણજુ
+SUS	સુસાન્ના	સુસા
+BEL	બેલ અને અજગર	બેલઅ
+1MA	1 મક્કાબી	1 મક્કા
+2MA	2 મક્કાબી	2 મક્કા
+1ES	1 એઝરા	1 એઝ
+MAN	મનાશ્શાની પ્રાર્થના	મનાશ્શાપ્રા
+PS2	ગીતશાસ્ત્ર 151	ગીશા151
+3MA	3 મક્કાબી	3 મક્કા
+2ES	2 એઝરા (લેટિન)	2 એઝ
+4MA	4 મક્કાબી	4 મક્કા
+ODA	ઓડ્સ	ઓડ્સ
+PSS	સુલેમાનનાં ગીતશાસ્ત્ર	સુગીશા
+LAO	લાઓદિકીઓને પત્ર	લાઓ
+# New Testament
+MAT	માથ્થી	માથ
+MRK	માર્ક	માર્ક
+LUK	લૂક	લૂક
+JHN	યોહાન	યોહ
+ACT	પ્રેરિતોનાં કૃત્યો	પ્રેકૃ
+ROM	રોમનોને પત્ર	રોમ
+1CO	કરિંથીઓને પહેલો પત્ર	1 કરિં
+2CO	કરિંથીઓને બીજો પત્ર	2 કરિં
+GAL	ગલાતીઓને પત્ર	ગલ
+EPH	એફેસીઓને પત્ર	એફે
+PHP	ફિલિપ્પીઓને પત્ર	ફિલિ
+COL	ક્લોસ્સીઓને પત્ર	કલો
+1TH	થેસ્સાલોનિકીઓને પહેલો પત્ર	1 થેસ
+2TH	થેસ્સાલોનિકીઓને બીજો પત્ર	2 થેસ
+1TI	તિમોથીને પહેલો પત્ર	1 તિમ
+2TI	તિમોથીને બીજો પત્ર	2 તિમ
+TIT	તિતસને પત્ર	તિત
+PHM	ફિલેમોનને પત્ર	ફિલે
+HEB	હિબ્રૂઓને પત્ર	હિબ
+JAS	યાકૂબનો પત્ર	યાકૂ
+1PE	પિતરનો પહેલો પત્ર	1 પિત
+2PE	પિતરનો બીજો પત્ર	2 પિત
+1JN	યોહાનનો પહેલો પત્ર	1 યોહ
+2JN	યોહાનનો બીજો પત્ર	2 યોહ
+3JN	યોહાનનો ત્રીજો પત્ર	3 યોહ
+JUD	યહૂદાનો પત્ર	યહૂ
+REV	પ્રકટીકરણ	પ્રક
+# Extended canon (Ethiopian, Syriac, etc.)
+ENO	હનોખ	હનોખ
+2BA	2 બારૂક	2 બારૂ
+LBA	બારૂકનો પત્ર	બારૂપ
+DAG	દાનિયેલ (ગ્રીક)	દાનિગ્રી
+EZA	એઝરાનું પ્રકટીકરણ	એઝપ્ર
+5EZ	5 એઝરા	5 એઝ
+6EZ	6 એઝરા	6 એઝ
+PS3	ગીતશાસ્ત્ર 152-155	ગીશા152
+JUB	જ્યુબિલીઝ	જ્યુબિ
+1MQ	1 મેકાબ્યાન	1 મેકા
+2MQ	2 મેકાબ્યાન	2 મેકા
+3MQ	3 મેકાબ્યાન	3 મેકા
+REP	ઠપકો	ઠપકો
+4BA	4 બારૂક	4 બારૂ

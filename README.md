@@ -93,6 +93,7 @@ rng.to_abbrevref()           # 'Mk 4:3-4:8'
 | `bis` | Bislama | Baibel long Bislama (BSSP, 1995) |
 | `fas` | Farsi (Persian) | Open Persian Contemporary Bible 2022 (OPCB, Biblica) |
 | `fra` | French | Bible en français courant / Louis Segond |
+| `guj` | Gujarati | Indian Revised Version (Gujarati) 2019 |
 | `hau` | Hausa | Littafi Mai Tsarki (Bible Society of Nigeria) |
 | `hin` | Hindi | Bible Society of India Hindi Old Version (Re-edited) |
 | `ibo` | Igbo | Akwụkwọ Nsọ (Bible Society of Nigeria) |
