@@ -1,5 +1,11 @@
 # Release Notes
 
+## Unreleased
+
+### Features
+
+- Added Gujarati (`guj`) localization via new `biblelib/book/books_guj.tsv` (draft). Protestant canon names and abbreviations follow the Indian Revised Version (Gujarati) 2019 (`\h` and `\toc3`); deuterocanonical/extended-canon rows are not in the IRV and are drafted by converting the Hindi rows into Gujarati script, so they need native review. Chapter and verse use Western digits and a colon separator. Usable through `BCVID.to_nameref(lang="guj")` / `to_abbrevref(lang="guj")` with no code changes.
+
 ## 0.6.1
 
 ### Features
